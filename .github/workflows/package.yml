@@ -100,7 +100,7 @@ env:
   PRELINK: ${{ inputs.prelink }}
   BOARD: liuqin
   CONFIG: liuqin_ipados18
-  STOCK_REPO: Document97/uefi-liuqin
+  STOCK_REPO: lijay559/uefi-liuqin
   STOCK_RELEASE: stock-V14.0.9.0.TMYCNXM
   # Pinned: `release`, its steps and this repository's scripts/package.sh are one
   # interface. Move both together.
